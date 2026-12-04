@@ -9,7 +9,7 @@ app.use(express.json());
 app.get('/',async (req,res)=>{
     
     return res.status(200).json({
-        message : "Server is Good. Nigga",
+        message : "Server is Good and working properly",
         success : true
     })
 })
